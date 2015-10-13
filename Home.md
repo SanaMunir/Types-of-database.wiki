@@ -3,8 +3,8 @@
 
  
 
-      # NAME SANA MUNIR
-      # MCS ROLL NO 09
+      **# NAME SANA MUNIR**
+      **# MCS ROLL NO 09**
 # Types of Database
 ## 1.Centralized Database
 ## 2.Distributed Database
